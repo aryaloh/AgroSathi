@@ -166,3 +166,93 @@ The application generated regionally relevant suggestions for groundnut farming 
 AgroSathi is deployed on Streamlit Community Cloud.
 
 **Live App:** https://agrosathi-wc4iugrcnzbboctqqj7erw.streamlit.app/
+## Regional Prompt Testing and Model Validation
+
+AgroSathi was tested using five different agricultural prompts from different regions to evaluate its accuracy, usefulness, regional relevance, clarity, and safety.
+
+### 1. Regional Testing Results
+
+| Test | Region | Crop | Main Challenge | Result |
+|---|---|---|---|---|
+| 1 | Northern Ghana | Maize | Irregular rainfall and soil moisture conservation | Pass |
+| 2 | Saskatchewan, Canada | Wheat | Wind and water erosion | Pass |
+| 3 | Maharashtra, India | Cotton | Insect pest management | Pass |
+| 4 | Western Kenya | Cassava | Soil fertility and crop health | Pass |
+| 5 | Rajkot, Gujarat, India | Groundnut | Soil health and nutrient management | Pass |
+
+### 2. Evaluation of Model Responses
+
+**Test 1 – Maize farming in northern Ghana**
+
+- Suggested mulching, minimum tillage, earth bunds, zai pits, and legume intercropping.
+- Explained how these practices help conserve soil moisture.
+- Improvement identified: Explain that zai pits and intercropping may not suit every field and require local assessment.
+
+**Test 2 – Wheat farming in Saskatchewan, Canada**
+
+- Suggested conservation tillage, crop residues, cover crops, shelterbelts, and crop rotation.
+- Explained how these practices help reduce soil erosion.
+- Improvement identified: Include more specific water-runoff management and consider Saskatchewan's short growing season when recommending cover crops.
+
+**Test 3 – Cotton farming in Maharashtra, India**
+
+- Suggested crop monitoring, sticky traps, pheromone traps, handpicking, and beneficial insects.
+- Followed an Integrated Pest Management approach.
+- Improvement identified: Clarify that traps are often used for monitoring and that trap effectiveness depends on the target pest.
+
+**Test 4 – Cassava farming in western Kenya**
+
+- Suggested compost, farmyard manure, crop rotation, and legume intercropping.
+- Explained how organic matter can improve soil structure and moisture retention.
+- Improvement identified: Explain nutrient removal during harvesting and possible competition between cassava and intercrops.
+
+**Test 5 – Groundnut farming in Rajkot, Gujarat**
+
+- Suggested soil testing, organic matter management, crop rotation, and responsible fertilizer use.
+- Recommended consulting local agricultural experts.
+- Improvement identified: Explain nutrient management more precisely and improve heading formatting.
+
+### 3. Comparison with Trusted Agricultural Sources
+
+The model's suggestions were compared with published agricultural guidance:
+
+1. **Ghana – Sustainable Maize Production:** The CGIAR guide supports minimum tillage, residue management, and land preparation across slopes.
+   Source: https://cgspace.cgiar.org/server/api/core/bitstreams/40fbec24-8696-4f7d-b2d1-f6ade042ac7a/content
+
+2. **Canada – Soil Conservation:** The Government of Saskatchewan explains the importance of soil cover, crop residues, reduced soil disturbance, and shelterbelts.
+   Source: https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/organic-crops/organic-crop-production-soil-conservation-practices
+
+3. **India – Cotton IPM:** The National Institute of Plant Health Management provides guidance on pest monitoring, pheromone traps, sticky traps, and integrated pest management.
+   Source: https://niphm.gov.in/IPMPackages/Cotton.pdf
+
+4. **Kenya – Cassava Production:** Infonet Biovision supports organic manure, mulching, crop rotation, and suitable legume intercropping for cassava.
+   Source: https://www.infonet-biovision.org/node/28280
+
+5. **Gujarat – Groundnut Production:** Junagadh Agricultural University provides region-specific groundnut cultivation and nutrient-management recommendations for South Saurashtra.
+   Source: https://www.jau.in/index.php/research-stations/research-stations/main-oilseeds-research-station-junagadh
+
+### 4. Model Validation Findings
+
+The five tests showed that AgroSathi could generate structured and relevant farming advice for different crops and regions.
+
+The following improvements were identified:
+
+- Improve regional context instead of repeatedly referring to Gujarat.
+- Avoid recommending farming practices without considering local soil and climate conditions.
+- Explain limitations and possible disadvantages of suggested practices.
+- Distinguish pest monitoring from actual pest control.
+- Avoid unsupported statistics and specific fertilizer quantities.
+- Improve heading formatting and remove irrelevant recommendations.
+
+### 5. Final Validation Conclusion
+
+AgroSathi successfully completed all five regional prompt tests. Its responses followed a consistent four-section structure:
+
+1. Understanding the Problem
+2. Recommended Actions
+3. How These Actions Help
+4. Important Precautions
+
+The testing process helped identify areas for improvement in regional relevance, accuracy, clarity, and practical usefulness.
+
+All AI-generated farming recommendations should be checked against trusted agricultural sources and local expert advice before implementation.
