@@ -28,7 +28,6 @@ except Exception:
         "Enter your Gemini API key",
         type="password"
     )
-)
 
 language = st.selectbox(
     "Choose your preferred language",
