@@ -256,3 +256,34 @@ AgroSathi successfully completed all five regional prompt tests. Its responses f
 The testing process helped identify areas for improvement in regional relevance, accuracy, clarity, and practical usefulness.
 
 All AI-generated farming recommendations should be checked against trusted agricultural sources and local expert advice before implementation.
+## Screenshots and Application Demonstration
+
+The following screenshots demonstrate AgroSathi's user interface, language selection, farming question input, and AI-generated farming recommendations.
+
+### 1. Application Interface
+
+![AgroSathi Application Interface](Screenshot%202026-12-20%20020718.png)
+
+### 2. Language Selection and User Input
+
+![Language Selection](Screenshot%202026-12-20%20020730.png)
+
+### 3. AI-Generated Farming Advice
+
+![Farming Advice](Screenshot%202026-12-20%20020737.png)
+
+### 4. Application Interaction
+
+![Application Interaction](Screenshot%202026-12-20%20020822.png)
+
+### 5. Additional Application Screenshots
+
+![AgroSathi Demonstration](Screenshot%202026-12-20%20020829.png)
+
+![AgroSathi Demonstration](Screenshot%202026-12-20%20022511.png)
+
+![AgroSathi Demonstration](Screenshot%202026-12-20%20022709.png)
+
+![AgroSathi Demonstration](Screenshot%202026-12-20%20022716.png)
+
+![AgroSathi Demonstration](Screenshot%202026-12-20%20022723.png)
