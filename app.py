@@ -19,9 +19,15 @@ st.write(
 )
 
 st.sidebar.header("Settings")
-api_key = st.sidebar.text_input(
-    "Enter your Gemini API key",
-    type="password"
+
+try:
+    api_key = st.secrets["GEMINI_API_KEY"]
+    st.sidebar.success("API key configured securely.")
+except Exception:
+    api_key = st.sidebar.text_input(
+        "Enter your Gemini API key",
+        type="password"
+    )
 )
 
 language = st.selectbox(
