@@ -287,3 +287,67 @@ The following screenshots demonstrate AgroSathi's user interface, language selec
 ![AgroSathi Demonstration](Screenshot%202026-12-20%20022716.png)
 
 ![AgroSathi Demonstration](Screenshot%202026-12-20%20022723.png)
+## Model Experimentation and Optimization
+
+AgroSathi was tested using different Gemini model settings to identify a suitable balance between response quality, clarity, and response length.
+
+### 1. Parameter Experimentation
+
+Six experiments were conducted using a common farming prompt about groundnut farming in Rajkot and water conservation.
+
+| Experiment | Temperature | Maximum Output Tokens |
+|---|---:|---:|
+| 1 | 0.2 | 500 |
+| 2 | 0.7 | 500 |
+| 3 | 1.0 | 500 |
+| 4 | 0.4 | 150 |
+| 5 | 0.4 | 500 |
+| 6 | 0.4 | 900 |
+
+### 2. Observations
+
+- **Temperature:** Different temperatures changed the wording, order, and examples in the responses. Higher temperature did not consistently improve accuracy.
+- **Short responses:** The 150-token setting produced an incomplete response.
+- **Medium responses:** The 500-token setting provided useful explanations but sometimes limited detail.
+- **Longer responses:** The 900-token setting allowed more explanation, although some answers contained more detail than necessary.
+
+### 3. Final Model Settings
+
+The following settings were selected for the final AgroSathi application:
+
+- Model: Gemini 3.5 Flash Lite
+- Temperature: 0.4
+- Maximum output tokens: 800
+
+These settings were selected to provide structured, readable farming advice while reducing the risk of responses being cut off.
+
+### 4. Feedback and Validation Checklist
+
+The following checklist was used to evaluate the generated responses:
+
+- [x] Advice is relevant to the crop and farming problem.
+- [x] Recommendations are explained clearly.
+- [x] Responses follow a structured format.
+- [x] Unsupported statistics are avoided.
+- [x] Fertilizer quantities and pesticide dosages are not guessed.
+- [x] Local agricultural expert advice is recommended.
+- [x] Important farming precautions are included.
+- [x] Regional relevance is evaluated.
+- [x] Responses are compared with trusted agricultural sources.
+- [x] Improvements are identified after testing.
+
+### 5. Prompt Optimization
+
+The original prompt was improved by adding instructions to:
+
+- Avoid inventing government schemes or guaranteed results.
+- Avoid unsupported statistics and exact percentage claims.
+- Avoid guessing fertilizer quantities or pesticide dosages.
+- Consider rainfall, soil moisture, and local conditions.
+- Recommend soil testing and consultation with local agricultural experts.
+
+### 6. Conclusion
+
+Experimentation helped identify suitable model settings and improve the quality of farming recommendations. AgroSathi uses a temperature of 0.4 and an output limit of 800 tokens to generate practical, structured advice.
+
+Model outputs are not guaranteed to be correct and should be independently checked before farmers make important decisions.
