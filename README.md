@@ -161,4 +161,8 @@ The application generated regionally relevant suggestions for groundnut farming 
 
 
 \## 
+## Live Application
 
+AgroSathi is deployed on Streamlit Community Cloud.
+
+**Live App:** https://agrosathi-wc4iugrcnzbboctqqj7erw.streamlit.app/
